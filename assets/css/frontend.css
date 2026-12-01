@@ -1,0 +1,264 @@
+/**
+ * Estilos Front-end para digitalDot Google Preferred Sources
+ */
+
+:root {
+    --ddgps-bottom: 24px;
+}
+
+/* Contenedor estándar dentro de entradas */
+.ddgps-wrapper {
+    margin: 28px 0;
+    padding: 14px 0;
+    clear: both;
+    box-sizing: border-box;
+}
+
+.ddgps-align-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.ddgps-align-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.ddgps-align-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+}
+
+/* Texto de invitación / CTA */
+.ddgps-cta-text {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0 0 12px 0;
+    color: #000000;
+    opacity: 1;
+}
+
+/* Contenedor del botón oficial y personalizado */
+.ddgps-button-container {
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+}
+
+/* ===================================================
+   Botón Personalizado digitalDot Google Preferred Sources
+   (Estilos base con especificidad cero :where para permitir sobreescribir sin !important)
+   =================================================== */
+:where(.ddgps-custom-btn) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 8px 18px;
+    border-radius: 9999px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.2, 0, 0, 1);
+    box-sizing: border-box;
+    white-space: nowrap;
+    border: 1px solid transparent;
+}
+
+/* Variante tema claro (Texto negro nítido sobre blanco) */
+:where(.ddgps-custom-btn.ddgps-btn--light, .ddgps-btn--light) {
+    background-color: #ffffff;
+    color: #000000;
+    border-color: #dadce0;
+    box-shadow: 0 1px 3px rgba(60, 64, 67, 0.08);
+}
+
+:where(.ddgps-custom-btn.ddgps-btn--light:hover, .ddgps-btn--light:hover) {
+    background-color: #f8f9fa;
+    border-color: #c6c9ce;
+    color: #000000;
+    box-shadow: 0 1px 4px rgba(60, 64, 67, 0.16);
+}
+
+/* Variante tema oscuro */
+:where(.ddgps-custom-btn.ddgps-btn--dark, .ddgps-btn--dark) {
+    background-color: #202124;
+    color: #e8eaed;
+    border-color: #5f6368;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+:where(.ddgps-custom-btn.ddgps-btn--dark:hover, .ddgps-btn--dark:hover) {
+    background-color: #303134;
+    border-color: #80868b;
+    color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+.ddgps-custom-btn:focus-visible {
+    outline: 2px solid #1a73e8;
+    outline-offset: 2px;
+}
+
+.ddgps-custom-btn .ddgps-btn-icon-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.ddgps-custom-btn .ddgps-btn-icon {
+    display: block;
+    width: 18px;
+    height: 18px;
+}
+
+.ddgps-custom-btn .ddgps-btn-text {
+    display: inline-block;
+    line-height: 1;
+}
+
+.ddgps-floating-widget .ddgps-custom-btn {
+    width: 100%;
+}
+
+/* ===================================================
+   Widget Flotante Fijo (Sticky)
+   =================================================== */
+.ddgps-floating-widget {
+    position: fixed;
+    z-index: 99999;
+    bottom: var(--ddgps-bottom, 24px);
+    background: #ffffff;
+    color: #202124;
+    border-radius: 12px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.14);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    padding: 16px 20px 14px 20px;
+    min-width: 250px;
+    max-width: 340px;
+    box-sizing: border-box;
+    display: block;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.ddgps-floating-bottom-right {
+    right: 24px;
+}
+
+.ddgps-floating-bottom-left {
+    left: 24px;
+}
+
+/* Variante tema oscuro */
+.ddgps-floating--dark {
+    background: #202124;
+    color: #e8eaed;
+    border-color: #3c4043;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.4);
+}
+
+.ddgps-floating--dark .ddgps-floating-cta {
+    color: #e8eaed;
+}
+
+.ddgps-floating--dark .ddgps-floating-close {
+    color: #9aa0a6;
+}
+
+.ddgps-floating--dark .ddgps-floating-close:hover {
+    background-color: #303134;
+    color: #ffffff;
+}
+
+.ddgps-floating-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.ddgps-floating-widget .ddgps-button-container {
+    min-height: 40px;
+    display: block;
+    width: 100%;
+}
+
+.ddgps-floating-widget [google-add-preferred-source-btn] {
+    display: inline-block;
+    min-width: 170px;
+    min-height: 38px;
+}
+
+/* Clase de cierre */
+.ddgps-floating-widget.ddgps-hidden {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+    pointer-events: none;
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+}
+
+/* Botón de cierre en el widget flotante */
+.ddgps-floating-close {
+    position: absolute;
+    top: 6px;
+    right: 8px;
+    width: 26px;
+    height: 26px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 18px;
+    line-height: 1;
+    color: #70757a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: background-color 0.2s, color 0.2s;
+    padding: 0;
+}
+
+.ddgps-floating-close:hover {
+    background-color: #f1f3f4;
+    color: #202124;
+}
+
+.ddgps-floating-close:focus-visible {
+    outline: 2px solid #1a73e8;
+    outline-offset: 1px;
+}
+
+.ddgps-floating-cta {
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.35;
+    margin-bottom: 10px;
+    display: block;
+    color: #000000;
+    padding-right: 24px;
+}
+
+/* Dispositivos móviles */
+@media (max-width: 600px) {
+    .ddgps-floating-widget {
+        bottom: var(--ddgps-bottom, 16px);
+        left: 16px;
+        right: 16px;
+        max-width: calc(100% - 32px);
+        padding: 14px 16px;
+    }
+}
+
+/* The fallback is hidden only after the official widget renders. */
+.ddgps-official-fallback[hidden] { display: none !important; }

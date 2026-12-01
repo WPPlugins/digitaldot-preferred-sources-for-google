@@ -1,0 +1,502 @@
+/**
+ * Estilos para el panel de administración
+ */
+.ddgps-admin-wrap {
+    max-width: 100%;
+    margin-top: 24px;
+}
+
+.ddgps-main-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+	margin-bottom: 20px !important;
+}
+
+.ddgps-brand-prefix {
+    color: #1d2327;
+    font-weight: 700;
+    letter-spacing: -0.2px;
+}
+
+.ddgps-title-separator {
+    color: #a7aaad;
+    margin: 0 10px;
+    font-weight: 300;
+}
+
+.ddgps-title-text {
+    color: #50575e;
+    font-weight: 400;
+}
+
+.ddgps-admin-columns {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.ddgps-admin-main {
+    flex: 1 1 65%;
+    min-width: 0;
+}
+
+.ddgps-admin-sidebar {
+    flex: 0 0 340px;
+    min-width: 300px;
+	position:  sticky;
+	top: 50px;
+}
+
+.ddgps-admin-card {
+    background: #ffffff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    padding: 24px 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.ddgps-domain-card {
+    background: #ffffff;
+}
+
+.ddgps-domain-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.ddgps-domain-card-header h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #1d2327;
+}
+
+.ddgps-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #f0f4f9;
+    color: #1f1f1f;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1;
+    padding: 5px 11px;
+    border-radius: 14px;
+    border: 1px solid #d3e3fd;
+    letter-spacing: 0.1px;
+}
+
+.ddgps-badge-dot {
+    width: 7px;
+    height: 7px;
+    background-color: #1a73e8;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.ddgps-highlight-domain {
+    background-color: #f6f7f7;
+    padding: 2px 6px;
+    border-radius: 4px;
+    border: 1px solid #dcdcde;
+    font-family: monospace;
+}
+
+.ddgps-domain-actions {
+    margin-top: 14px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.ddgps-btn-external {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    vertical-align: middle;
+}
+
+.ddgps-btn-external .dashicons {
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+    line-height: 16px;
+    margin: 0;
+    vertical-align: middle;
+}
+
+.ddgps-notice-subfolder {
+    margin: 12px 0 14px 0;
+    padding: 8px 12px;
+}
+
+.ddgps-form-card .form-table th {
+    font-weight: 600;
+    color: #1d2327;
+    width: 220px;
+    padding: 20px 10px 20px 0;
+}
+
+.ddgps-form-card .form-table td {
+    padding: 20px 10px;
+}
+
+.ddgps-placement-options {
+    margin: 0;
+    padding: 0;
+}
+
+.ddgps-placement-item {
+    margin-bottom: 16px;
+}
+
+.ddgps-subtext {
+    display: block;
+    margin-left: 24px;
+    margin-top: 2px;
+}
+
+.ddgps-suboptions-box {
+    margin: 10px 0 6px 24px;
+    padding: 14px 18px;
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+}
+
+.ddgps-suboption-field {
+    display: flex;
+    align-items: center;
+}
+
+.ddgps-hidden-element {
+    display: none;
+}
+
+.ddgps-field-spacing-top {
+    margin-top: 10px;
+}
+
+.ddgps-field-spacing-bottom {
+    margin-bottom: 8px;
+}
+
+.ddgps-select-lang {
+    min-width: 280px;
+}
+
+.ddgps-post-types-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 620px;
+}
+
+.ddgps-post-type-card {
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    padding: 10px 14px;
+}
+
+.ddgps-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.ddgps-checkbox-title {
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.ddgps-post-type-card .description {
+    margin: 4px 0 0 26px;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.ddgps-pill-recommended {
+    background-color: #2271b1;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    margin-left: 6px;
+}
+
+.ddgps-sidebar-card h3 {
+    margin-top: 0;
+    font-size: 16px;
+    color: #1d2327;
+}
+
+.ddgps-sidebar-subtitle {
+    margin: 16px 0 6px 0;
+    font-size: 13px;
+}
+
+.ddgps-code-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-top: 8px;
+}
+
+.ddgps-code-box code {
+    background: transparent;
+    padding: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #2271b1;
+}
+
+.ddgps-params-list {
+    list-style: disc;
+    margin: 8px 0 0 18px;
+    padding: 0;
+    font-size: 12px;
+    color: #50575e;
+    line-height: 1.5;
+}
+
+.ddgps-params-list code {
+    font-size: 11px;
+}
+
+@media (max-width: 960px) {
+    .ddgps-admin-columns {
+        flex-direction: column;
+    }
+    .ddgps-admin-sidebar {
+        flex: 1 1 100%;
+        width: 100%;
+    }
+}
+
+.ddgps-button-type-options .ddgps-placement-item {
+    margin-bottom: 12px;
+}
+
+/* Tarjeta de Registro de Diagnóstico */
+.ddgps-diagnostic-card {
+    margin-top: 24px;
+}
+
+.ddgps-diagnostic-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #dcdcde;
+    padding-bottom: 14px;
+}
+
+.ddgps-diagnostic-title-area h3 {
+    margin: 0 0 4px 0;
+    font-size: 16px;
+    color: #1d2327;
+}
+
+.ddgps-diagnostic-title-area p {
+    margin: 0;
+    font-size: 13px;
+    color: #50575e;
+}
+
+textarea.ddgps-log-textarea,
+textarea.ddgps-log-textarea[readonly],
+#ddgps-diagnostic-log-view {
+    font-family: Consolas, Monaco, "Courier New", monospace !important;
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+    opacity: 1 !important;
+    border: 1px solid #8c8f94 !important;
+    border-radius: 4px;
+    padding: 12px 14px;
+    width: 100%;
+    box-sizing: border-box;
+    white-space: pre-wrap;
+    word-break: break-word;
+    resize: vertical;
+    min-height: 180px;
+}
+
+/* Interruptor Switch moderno tipo botón */
+.ddgps-switch-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.ddgps-switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.ddgps-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.ddgps-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #c3c4c7;
+    transition: .25s ease;
+    border-radius: 24px;
+}
+
+.ddgps-slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .25s ease;
+    border-radius: 50%;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.ddgps-switch input:checked + .ddgps-slider {
+    background-color: #2271b1;
+}
+
+.ddgps-switch input:checked + .ddgps-slider:before {
+    transform: translateX(20px);
+}
+
+.ddgps-title-with-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 4px;
+}
+
+.ddgps-title-with-status h3 {
+    margin: 0;
+}
+
+.ddgps-diagnostic-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ddgps-status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 12px;
+    line-height: 1;
+}
+
+.ddgps-status--active {
+    background-color: #e6f4ea;
+    color: #137333;
+    border: 1px solid #ceead6;
+}
+
+.ddgps-status--inactive {
+    background-color: #f1f3f4;
+    color: #5f6368;
+    border: 1px solid #dadce0;
+}
+
+/* Pantalla independiente de estadísticas */
+.ddgps-stats-summary h2,
+.ddgps-stats-card h2 {
+    margin: 0 0 12px;
+    font-size: 16px;
+    color: #1d2327;
+}
+
+.ddgps-stats-count {
+    margin: 0 0 8px;
+    font-size: 32px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #2271b1;
+    font-variant-numeric: tabular-nums;
+}
+
+.ddgps-stats-list-wrap {
+    overflow-x: auto;
+    margin-top: 16px;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+}
+
+.ddgps-stats-table {
+    margin: 0;
+    border: 0;
+    font-size: 13px;
+}
+
+.ddgps-stats-table th,
+.ddgps-stats-table td {
+    padding: 12px 16px;
+    vertical-align: middle;
+}
+
+.ddgps-stats-table td:first-child {
+    overflow-wrap: anywhere;
+}
+
+.ddgps-stats-table .ddgps-stats-clicks {
+    width: 100px;
+    text-align: right;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.ddgps-no-stats {
+    font-style: italic;
+    color: #646970;
+}
+
+/* Static admin presentation. */
+.ddgps-admin-wrap .ddgps-admin-inline-1 { border-left: 4px solid #dba617; background: #fff; padding: 18px 22px; margin-bottom: 24px; border-radius: 8px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+.ddgps-admin-wrap .ddgps-admin-inline-2 { margin: 0 0 10px 0; font-size: 14px; font-weight: 700; color: #1d2327; display: flex; align-items: center; gap: 8px; }
+.ddgps-admin-wrap .ddgps-admin-inline-3 { color: #dba617; font-size: 20px; width: 20px; height: 20px; }
+.ddgps-admin-wrap .ddgps-admin-inline-4 { margin: 0 0 8px 0; font-size: 13px; color: #50575e; }
+.ddgps-admin-wrap .ddgps-admin-inline-5 { margin: 0 0 4px 20px; list-style: disc; font-size: 12px; line-height: 1.6; color: #50575e; }
+.ddgps-admin-wrap .ddgps-admin-inline-6 { background: #f0f0f1; padding: 2px 6px; border-radius: 3px; font-size: 11px; }
+.ddgps-admin-wrap .ddgps-admin-inline-7 { margin-top: 6px; }
+.ddgps-admin-wrap .ddgps-admin-inline-8 { margin: 2px 0 0 15px; list-style: circle; }
+.ddgps-admin-wrap .ddgps-admin-inline-9 { background-color: #ffffff !important; color: #000000 !important; -webkit-text-fill-color: #000000 !important; opacity: 1 !important; border: 1px solid #8c8f94 !important; }
+.ddgps-admin-wrap .ddgps-admin-inline-10 { margin-top: 10px; font-size: 11px; }
